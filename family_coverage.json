@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-medc17-tuning-software",
     "https://www.aesoftech.eu/bosch-medc17-tuning-software"
   ],
-  "matched_variants_count": 1137,
+  "matched_variants_count": 1121,
   "brands": {
     "PEUGEOT": [
       "EDC17C09",
@@ -149,9 +149,7 @@
       "EDC17C06",
       "EDC17C41",
       "EDC17C42",
-      "EDC17C50",
-      "EDC17C50_C56",
-      "EDC17C56",
+      "EDC17C50-C56",
       "EDC17C60",
       "EDC17C76",
       "EDC17CP01",
@@ -172,9 +170,7 @@
       "EDC17C06",
       "EDC17C41",
       "EDC17C42",
-      "EDC17C50",
-      "EDC17C50_C56",
-      "EDC17C56",
+      "EDC17C50-C56",
       "EDC17C60",
       "EDC17C76",
       "EDC17CP01",
@@ -1225,11 +1221,7 @@
       "EDC17CV54",
       "EDC17UC31"
     ],
-    "CHALLENGER MT700": [
-      "EDC17CV44"
-    ],
     "DAF": [
-      "EDC17C1",
       "EDC17CV01"
     ],
     "DEUTZ": [
@@ -1251,20 +1243,13 @@
     "FORD TRUCKS": [
       "EDC17CV41"
     ],
-    "FENDT 930": [
-      "EDC17CV52"
-    ],
     "FENDT": [
       "EDC17CV41",
-      "EDC17CV44",
       "EDC17CV52",
       "EDC17CV56"
     ],
     "HITACHI": [
       "EDC17CV52"
-    ],
-    "HURLIMANN": [
-      "EDC17C53"
     ],
     "INTERNATIONAL": [
       "EDC17CV42"
@@ -1315,8 +1300,7 @@
       "EDC17CV44"
     ],
     "MERCEDES-BENZ TRUCKS": [
-      "EDC17CV41",
-      "EDC17CV52"
+      "EDC17CV41"
     ],
     "MITSUBISHI FUSO": [
       "EDC17C49",
@@ -1340,9 +1324,6 @@
     "MULLINS": [
       "EDC17CV41"
     ],
-    "PERKINS": [
-      "EDC17C49"
-    ],
     "QMATEC": [
       "EDC17CV52"
     ],
@@ -1365,27 +1346,12 @@
     "VOLVO TRUCKS": [
       "EDC17CV41"
     ],
-    "VALTRA A93": [
-      "EDC17CV44"
-    ],
-    "VALTRA N123": [
-      "EDC17CV44"
-    ],
-    "VALTRA T194": [
-      "EDC17CV41"
-    ],
-    "VALTRA T213": [
-      "EDC17CV44"
-    ],
     "VOLKSWAGEN TRUCKS": [
       "EDC17C46",
       "EDC17CV41"
     ],
     "YANMAR": [
       "EDC17CV54"
-    ],
-    "YTO MOTOR": [
-      "EDC17CV43"
     ],
     "ZETOR": [
       "EDC17CV52"
