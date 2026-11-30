@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-medc17-tuning-software",
     "https://www.aesoftech.eu/bosch-medc17-tuning-software"
   ],
-  "matched_variants_count": 1121,
+  "matched_variants_count": 1150,
   "brands": {
     "PEUGEOT": [
       "EDC17C09",
@@ -71,6 +71,7 @@
       "EDC17C19",
       "EDC17C42",
       "EDC17C43-CP46",
+      "EDC17C46",
       "EDC17C49",
       "EDC17C54",
       "EDC17C60",
@@ -85,6 +86,7 @@
       "EDC17CP10",
       "EDC17CP11",
       "EDC17CP14",
+      "EDC17CP14 EDC17CP20",
       "EDC17CP20",
       "EDC17CP21",
       "EDC17CP24",
@@ -200,6 +202,7 @@
       "EDC17C41",
       "EDC17C42",
       "EDC17C43-CP46",
+      "EDC17C46",
       "EDC17C49",
       "EDC17C54",
       "EDC17C60",
@@ -214,6 +217,7 @@
       "EDC17CP10",
       "EDC17CP11",
       "EDC17CP14",
+      "EDC17CP14 EDC17CP20",
       "EDC17CP20",
       "EDC17CP21",
       "EDC17CP24",
@@ -297,6 +301,14 @@
       "EDC17C53",
       "EDC17C81"
     ],
+    "GWM": [
+      "EDC17C53",
+      "EDC17C81"
+    ],
+    "HAVAL": [
+      "EDC17C53",
+      "EDC17C81"
+    ],
     "CHRYSLER": [
       "EDC17C09",
       "EDC17C10",
@@ -346,6 +358,7 @@
       "EDC17C41",
       "EDC17C42",
       "EDC17C43-CP46",
+      "EDC17C46",
       "EDC17C49",
       "EDC17C54",
       "EDC17C60",
@@ -360,6 +373,7 @@
       "EDC17CP10",
       "EDC17CP11",
       "EDC17CP14",
+      "EDC17CP14 EDC17CP20",
       "EDC17CP20",
       "EDC17CP21",
       "EDC17CP24",
@@ -470,6 +484,10 @@
       "MED17.7.X",
       "MEDC17"
     ],
+    "MAXUS": [
+      "EDC17C53",
+      "EDC17C81"
+    ],
     "DODGE": [
       "EDC17C79"
     ],
@@ -534,6 +552,9 @@
       "MED17.2",
       "MED17.2.2"
     ],
+    "FOTON": [
+      "EDC17C81"
+    ],
     "GMC": [
       "EDC17CP18"
     ],
@@ -549,6 +570,9 @@
       "EDC17CP06-16",
       "MED17.9.3"
     ],
+    "HUANGHAI": [
+      "EDC17C81"
+    ],
     "HYUNDAI": [
       "EDC17C01",
       "EDC17C08",
@@ -562,6 +586,17 @@
       "MED17.9.8"
     ],
     "KIA": [
+      "EDC17C08",
+      "EDC17C53",
+      "EDC17C57",
+      "EDC17CP14",
+      "MED17.1.4",
+      "MED17.9.11-12",
+      "MED17.9.21",
+      "MED17.9.2X",
+      "MED17.9.8"
+    ],
+    "GENESIS": [
       "EDC17C08",
       "EDC17C53",
       "EDC17C57",
@@ -593,12 +628,6 @@
     "JAC": [
       "EDC17C81"
     ],
-    "JAGUAR XJ": [
-      "EDC17CP11"
-    ],
-    "JMC": [
-      "EDC17C63"
-    ],
     "JAGUAR": [
       "EDC17C08",
       "EDC17CP11",
@@ -616,6 +645,9 @@
       "MED17.9.7-17.9.9",
       "MED17.9.9",
       "MEDC17.9"
+    ],
+    "JMC": [
+      "EDC17C63"
     ],
     "LAND ROVER": [
       "EDC17C08",
@@ -650,6 +682,7 @@
       "EDC17C41",
       "EDC17C42",
       "EDC17C43-CP46",
+      "EDC17C46",
       "EDC17C49",
       "EDC17C53",
       "EDC17C54",
@@ -665,6 +698,7 @@
       "EDC17CP10",
       "EDC17CP11",
       "EDC17CP14",
+      "EDC17CP14 EDC17CP20",
       "EDC17CP20",
       "EDC17CP21",
       "EDC17CP24",
@@ -725,10 +759,6 @@
       "MED17.3.4",
       "MED17.3.X",
       "MED17.6.9"
-    ],
-    "MAXUS": [
-      "EDC17C53",
-      "EDC17C81"
     ],
     "SMART": [
       "EDC17C01",
@@ -826,6 +856,7 @@
       "EDC17C41",
       "EDC17C42",
       "EDC17C43-CP46",
+      "EDC17C46",
       "EDC17C49",
       "EDC17C54",
       "EDC17C60",
@@ -840,6 +871,7 @@
       "EDC17CP10",
       "EDC17CP11",
       "EDC17CP14",
+      "EDC17CP14 EDC17CP20",
       "EDC17CP20",
       "EDC17CP21",
       "EDC17CP24",
@@ -930,6 +962,7 @@
       "EDC17C19",
       "EDC17C42",
       "EDC17C43-CP46",
+      "EDC17C46",
       "EDC17C49",
       "EDC17C54",
       "EDC17C60",
@@ -944,6 +977,7 @@
       "EDC17CP10",
       "EDC17CP11",
       "EDC17CP14",
+      "EDC17CP14 EDC17CP20",
       "EDC17CP20",
       "EDC17CP21",
       "EDC17CP24",
@@ -1001,6 +1035,7 @@
       "EDC17C19",
       "EDC17C42",
       "EDC17C43-CP46",
+      "EDC17C46",
       "EDC17C49",
       "EDC17C54",
       "EDC17C60",
@@ -1015,6 +1050,7 @@
       "EDC17CP10",
       "EDC17CP11",
       "EDC17CP14",
+      "EDC17CP14 EDC17CP20",
       "EDC17CP20",
       "EDC17CP21",
       "EDC17CP24",
@@ -1316,6 +1352,9 @@
       "EDC17CV52"
     ],
     "MAROT": [
+      "EDC17CV52"
+    ],
+    "MECALAC": [
       "EDC17CV52"
     ],
     "MERLO": [
