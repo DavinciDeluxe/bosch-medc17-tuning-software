@@ -754,6 +754,11 @@
     "LOTUS": [
       "MED17.1.6X"
     ],
+    "MAHINDRA": [
+      "EDC17C53",
+      "EDC17C55",
+      "EDC17C81"
+    ],
     "MASERATI": [
       "EDC17C79",
       "MED17.3.4",
@@ -828,11 +833,6 @@
       "EDC17C49",
       "EDC17CP15",
       "EDC17CP52"
-    ],
-    "MAHINDRA": [
-      "EDC17C53",
-      "EDC17C55",
-      "EDC17C81"
     ],
     "NISSAN": [
       "EDC17C11",
